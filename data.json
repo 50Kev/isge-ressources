@@ -1,0 +1,144 @@
+{
+ "classes": [
+  [
+   "Toutes",
+   "1ATC FI",
+   "2AEI",
+   "2ARIT",
+   "2AMI"
+  ],
+  [
+   "ITRST",
+   "ITMSI",
+   "ITISE"
+  ],
+  [
+   "IC1-A",
+   "IC1-B",
+   "IC1-C",
+   "IC2-A",
+   "IC2-B",
+   "IC3-GSE",
+   "IC3-GSN"
+  ]
+ ],
+ "docs": [
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "Codage et arithmétique binaire",
+   "m": "Électronique numérique",
+   "y": 2025,
+   "u": ""
+  },
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "Algèbre de Boole et Karnaugh",
+   "m": "Électronique numérique",
+   "y": 2025,
+   "u": ""
+  },
+  {
+   "c": "2AEI",
+   "t": "Ancien sujet",
+   "n": "Examen de mathématiques (Fourier, Laplace)",
+   "m": "Mathématiques",
+   "y": 2024,
+   "u": ""
+  },
+  {
+   "c": "2AEI",
+   "t": "Corrigé",
+   "n": "Transformée en Z, corrigé détaillé",
+   "m": "Mathématiques",
+   "y": 2025,
+   "u": ""
+  },
+  {
+   "c": "IC1-A",
+   "t": "Cours",
+   "n": "Introduction à MATLAB et Simulink",
+   "m": "Automatique",
+   "y": 2025,
+   "u": ""
+  }
+ ],
+ "edt": {
+  "1ATC FI": {
+   "_ex": 1,
+   "Lun": [
+    [
+     "08:00",
+     "10:00",
+     "Électronique numérique",
+     "Salle 1"
+    ],
+    [
+     "10:15",
+     "12:15",
+     "Mathématiques",
+     "Salle 1"
+    ]
+   ],
+   "Mar": [
+    [
+     "08:00",
+     "10:00",
+     "Informatique",
+     "Salle info"
+    ]
+   ],
+   "Mer": [
+    [
+     "10:00",
+     "12:00",
+     "Physique",
+     "Salle 2"
+    ]
+   ]
+  },
+  "2AEI": {
+   "_ex": 1,
+   "Lun": [
+    [
+     "08:00",
+     "10:00",
+     "Automatique",
+     "Salle 3"
+    ]
+   ],
+   "Jeu": [
+    [
+     "14:00",
+     "17:00",
+     "TP MATLAB",
+     "Labo"
+    ]
+   ]
+  }
+ },
+ "news": [
+  {
+   "c": "Toutes",
+   "k": "Conseil",
+   "t": "Mets tes TP sur GitHub",
+   "x": "Un historique propre de tes projets vaut plus qu’une ligne de CV.",
+   "d": "2026-11-22"
+  },
+  {
+   "c": "Toutes",
+   "k": "Conseil",
+   "t": "Programme un peu chaque jour",
+   "x": "Trente minutes par jour valent mieux qu’une longue séance le week-end.",
+   "d": "2026-11-20"
+  },
+  {
+   "c": "2AEI",
+   "k": "Emploi du temps",
+   "t": "Exemple : emploi du temps de la semaine publié",
+   "x": "À remplacer par une vraie annonce.",
+   "d": "2026-11-22"
+  }
+ ]
+}

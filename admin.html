@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · ISGE-BF Ressources</title>
+<link rel="icon" href="assets/acte-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ab:#27408f;--ag:#64b721;--ay:#e9ae22;--ak:#141414;--navy:#0a1f5c;--paper:#f6efe3;--card:#fffaf1;--ink:#1a2040;--mute:#5d6279;--line:#e2d4bd;--red:#d64545}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.5 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--ab)}
+.top{position:relative;overflow:hidden;background:linear-gradient(120deg,#0a1f5c,#16348f 60%,#1d5a52);color:#fff;padding:22px max(18px,calc((100vw - 1040px)/2)) 26px}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--ab) 0 25%,var(--ag) 0 50%,var(--ay) 0 75%,#e9e9e9 0)}
+.top .wm{position:absolute;right:-60px;top:-60px;width:300px;height:300px;background:url(assets/acte-icon.png) center/contain no-repeat;filter:brightness(0) invert(1);opacity:.08;animation:sp 50s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.tr{position:relative;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.tr img{width:54px;height:54px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.tr h1{font-size:28px}.tr p{margin:0;color:#c7d3f2}
+.tr .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.25)}
+.dot{width:9px;height:9px;border-radius:50%;background:#999}.dot.on{background:var(--ag);box-shadow:0 0 10px var(--ag)}
+main{max-width:1040px;margin:0 auto;padding:24px 18px 80px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 2px 0 rgba(0,0,0,.03)}
+.card h2{font-size:21px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.ic{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;font-size:20px;flex:none}
+.ic.b{background:#e3e8fb}.ic.g{background:#e6f5d9}.ic.y{background:#fbefd2}.ic.k{background:#e8e8ea}
+.hint{color:var(--mute);font-size:14px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px;color:var(--mute)}
+input,select,textarea{border:1.5px solid var(--line);border-radius:11px;padding:10px 12px;background:#fff;font-weight:400;color:var(--ink);min-width:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ab);box-shadow:0 0 0 3px rgba(39,64,143,.15)}
+.btn{border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer;background:var(--ab);color:#fff;display:inline-flex;align-items:center;gap:8px}
+.btn.g{background:var(--ag)}.btn.y{background:var(--ay);color:#2a1d00}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn.red{background:transparent;color:var(--red);border:1.5px solid #f0c9c9;padding:7px 14px}
+.btn:disabled{opacity:.5;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.tab{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:10px 16px;cursor:pointer;font-weight:700;display:flex;align-items:center;gap:8px}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 8px 22px rgba(10,31,92,.3)}
+.tab .n{font-size:12px;background:rgba(127,127,127,.18);border-radius:999px;padding:1px 8px}
+.drop{border:2.5px dashed #b9c4e6;border-radius:18px;padding:34px 18px;text-align:center;cursor:pointer;background:linear-gradient(135deg,#f2f5ff,#f6fbef);transition:.2s}
+.drop.over{border-color:var(--ag);background:#eef9e3;transform:scale(1.01)}
+.drop b{display:block;font:700 18px "Bricolage Grotesque",sans-serif;margin:8px 0 2px}
+.drop .big{font-size:42px}
+.cls{border:1px solid var(--line);border-radius:14px;margin-top:10px;background:#fff;overflow:hidden}
+.cls>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 16px;font-weight:700}
+.cls>summary::-webkit-details-marker{display:none}
+.cls>summary .c{font:800 17px "Bricolage Grotesque",sans-serif}
+.cls>summary .m{color:var(--mute);font-weight:500;font-size:13px}
+.cls>summary input{width:18px;height:18px}
+.day{padding:8px 16px 4px;border-top:1px solid #f0e7d8}
+.day h3{font-size:14px;color:var(--ab);margin:4px 0 6px}
+.sl{display:grid;grid-template-columns:72px 72px 2fr 1fr 1.3fr 34px;gap:6px;margin-bottom:6px}
+.sl input{padding:7px 8px;font-size:14px;border-radius:8px}
+.x{border:0;background:#fbe3e3;color:var(--red);border-radius:8px;cursor:pointer;font-weight:700}
+.add{border:1.5px dashed var(--line);background:none;border-radius:8px;padding:5px 12px;cursor:pointer;color:var(--mute);font-size:13px;margin:0 0 8px}
+.list{display:grid;gap:8px;margin-top:14px}
+.it{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-left:6px solid var(--ab);border-radius:12px;padding:10px 14px}
+.it[data-t="TD"]{border-left-color:var(--ag)}.it[data-t="Corrigé"]{border-left-color:var(--ay)}.it[data-t="Cours"]{border-left-color:#6c4bd8}.it[data-t="news"]{border-left-color:var(--ag)}
+.it .t{flex:1;min-width:0}.it .t b{display:block}.it .t small{color:var(--mute)}
+.warn{background:#fff6e0;border:1px solid #f1d38a;border-radius:12px;padding:10px 14px;font-size:14px;margin-top:12px}
+.lock{max-width:560px;margin:40px auto}
+.lock ol{padding-left:20px;color:var(--mute);font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ak);color:#fff;padding:12px 20px;border-radius:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .3s;z-index:50;max-width:90vw}
+#toast.on{transform:translateX(-50%)}#toast.err{background:var(--red)}#toast.ok{background:#2f7d1a}
+.spin{width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+[hidden]{display:none!important}
+@media (max-width:700px){.sl{grid-template-columns:1fr 1fr;}.sl input:nth-child(3),.sl input:nth-child(4),.sl input:nth-child(5){grid-column:span 2}.tr h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="top"><i class="wm"></i>
+ <div class="tr"><img src="assets/acte-icon.png" alt="ACTE"><div><h1>Espace admin</h1><p>ISGE-BF Ressources · offert par ACTE</p></div><span class="sp"></span>
+ <span class="pill"><i class="dot" id="dot"></i><span id="who">Non connecté</span></span><a class="pill" href="./" target="_blank">Voir le site ↗</a></div>
+</header>
+
+<main>
+<!-- Connexion -->
+<section class="card lock" id="login">
+ <h2><span class="ic b">🔑</span>Connexion</h2>
+ <p class="hint">Entre le code d’accès qu’on t’a donné pour gérer le site.</p>
+ <label>Code d’accès<input id="token" type="password" placeholder="Colle ton code ici" autocomplete="off"></label>
+ <details id="adv" style="margin-top:12px"><summary class="hint" style="cursor:pointer;margin:0">Réglages avancés</summary>
+  <div class="grid" style="margin-top:10px">
+   <label>Compte<input id="owner" autocomplete="off"></label>
+   <label>Projet<input id="repo" autocomplete="off"></label>
+  </div></details>
+ <div class="row"><button class="btn" id="connect">Se connecter</button></div>
+</section>
+
+<div id="app" hidden>
+ <nav class="tabs" role="tablist">
+  <button class="tab" role="tab" data-p="pe" aria-selected="true">📅 Emploi du temps <span class="n" id="ne">0</span></button>
+  <button class="tab" role="tab" data-p="pd">📚 Sujets &amp; TD <span class="n" id="nd">0</span></button>
+  <button class="tab" role="tab" data-p="pn">📣 Nouveautés <span class="n" id="nn">0</span></button>
+  <button class="tab" role="tab" data-p="ps">⚙️ Réglages</button>
+ </nav>
+
+ <!-- Emploi du temps -->
+ <section id="pe" class="pane">
+  <div class="card">
+   <h2><span class="ic b">📅</span>Publier l’emploi du temps de la semaine</h2>
+   <p class="hint">Dépose le PDF reçu chaque semaine. Les cours de chaque classe sont lus automatiquement : vérifie, corrige si besoin, puis publie.</p>
+   <div class="drop" id="drop" tabindex="0"><div class="big">📄</div><b>Glisse le PDF ici</b><span class="hint">ou clique pour le choisir</span><input type="file" id="pdf" accept="application/pdf" hidden></div>
+   <div id="xs" hidden>
+    <div class="row"><label>Semaine du<input type="date" id="wk"></label><span class="hint" id="xinfo" style="margin:18px 0 0"></span></div>
+    <div id="xw"></div>
+    <div id="xl"></div>
+    <div class="row"><button class="btn g" id="pub">🚀 Publier sur le site</button><label style="flex-direction:row;align-items:center;gap:8px;color:var(--ink)"><input type="checkbox" id="annonce" checked> Ajouter une annonce « nouvel emploi du temps »</label></div>
+   </div>
+  </div>
+  <div class="card">
+   <h2><span class="ic g">🗂️</span>En ligne actuellement</h2>
+   <p class="hint">Clique sur une classe pour modifier son emploi du temps à la main.</p>
+   <div class="list" id="el"></div>
+  </div>
+ </section>
+
+ <!-- Documents -->
+ <section id="pd" class="pane" hidden>
+  <div class="card">
+   <h2><span class="ic y">📚</span>Ajouter un ancien sujet, TD, corrigé ou cours</h2>
+   <div class="grid" style="margin-top:12px">
+    <label>Classe<input id="dc" list="clist" placeholder="ex. IC1-B"></label>
+    <label>Type<select id="dt"><option>Ancien sujet</option><option>TD</option><option>Corrigé</option><option>Cours</option></select></label>
+    <label>Matière<input id="dm" placeholder="ex. Électromagnétisme"></label>
+    <label>Année<input id="dy" type="number" min="2000" max="2100"></label>
+   </div>
+   <label style="margin-top:12px">Titre<input id="dn" placeholder="ex. Examen final, session 1"></label>
+   <label style="margin-top:12px">Fichier PDF<input id="df" type="file" accept="application/pdf"></label>
+   <div class="row"><button class="btn y" id="dadd">⬆️ Envoyer le document</button><span class="hint" style="margin:0">Max. 25 Mo par fichier.</span></div>
+  </div>
+  <div class="card"><h2><span class="ic k">🗃️</span>Documents en ligne</h2><input id="dq" placeholder="Filtrer…" style="width:100%;margin-top:8px"><div class="list" id="dl"></div></div>
+ </section>
+
+ <!-- Nouveautés -->
+ <section id="pn" class="pane" hidden>
+  <div class="card">
+   <h2><span class="ic g">📣</span>Nouvelle annonce</h2>
+   <div class="grid" style="margin-top:12px">
+    <label>Pour<input id="nc" list="clist" value="Toutes"></label>
+    <label>Type<select id="nk"><option>Annonce</option><option>Emploi du temps</option><option>Conseil</option><option>Devoir</option></select></label>
+    <label>Date<input id="nd2" type="date"></label>
+   </div>
+   <label style="margin-top:12px">Titre<input id="nt"></label>
+   <label style="margin-top:12px">Texte<textarea id="nx" rows="3"></textarea></label>
+   <div class="row"><button class="btn g" id="nadd">📣 Publier l’annonce</button></div>
+  </div>
+  <div class="card"><h2><span class="ic k">📰</span>Annonces en ligne</h2><div class="list" id="nl"></div></div>
+ </section>
+
+ <!-- Réglages -->
+ <section id="ps" class="pane" hidden>
+  <div class="card">
+   <h2><span class="ic k">⚙️</span>Réglages</h2>
+   <p class="hint">Les changements apparaissent sur le site en 1 à 2 minutes.</p><span id="rinfo" hidden></span>
+   <div class="row"><button class="btn ghost" id="reload">🔄 Actualiser</button><button class="btn red" id="logout">Se déconnecter</button></div>
+  </div>
+ </section>
+</div>
+</main>
+<datalist id="clist"></datalist>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="edt-extract.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+var JOURS=["Lun","Mar","Mer","Jeu","Ven","Sam"];
+var C={},DATA=null,X=null,XF=null;
+try{C=JSON.parse(localStorage.getItem("acte-admin")||"{}")}catch(e){}
+
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function toast(m,k){if(k==="err"&&/^(Bad credentials|Not Found|Resource not accessible|Erreur \d+)/i.test(m))m="Action refusée. Reconnecte-toi avec ton code d’accès.";var t=$("toast");t.textContent=m;t.className="on "+(k||"");clearTimeout(t._h);t._h=setTimeout(function(){t.className=""},k==="err"?7000:3500)}
+function busy(b,on,txt){if(on){b._t=b.innerHTML;b.disabled=true;b.innerHTML='<i class="spin"></i> '+(txt||"Envoi…")}else{b.disabled=false;b.innerHTML=b._t}}
+function today(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function fr(d){return d?d.split("-").reverse().join("/"):""}
+function slug(s){return (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,50)||"doc"}
+
+/* ---------- API GitHub ---------- */
+function gh(method,path,body){
+ return fetch("https://api.github.com/repos/"+C.owner+"/"+C.repo+path,{method:method,headers:{"Authorization":"Bearer "+C.token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},body:body?JSON.stringify(body):undefined})
+ .then(function(r){if(r.status===204)return null;return r.json().then(function(j){if(!r.ok){var e=new Error(j.message||("Erreur "+r.status));e.status=r.status;throw e}return j})})}
+function b64utf8(s){return btoa(unescape(encodeURIComponent(s)))}
+function utf8b64(b){return decodeURIComponent(escape(atob(b.replace(/\n/g,""))))}
+function fileB64(f){return new Promise(function(ok,ko){var r=new FileReader();r.onload=function(){ok(r.result.split(",")[1])};r.onerror=ko;r.readAsDataURL(f)})}
+function getData(){return gh("GET","/contents/data.json?ref="+C.branch+"&t="+Date.now()).then(function(j){return{data:JSON.parse(utf8b64(j.content)),sha:j.sha}})}
+/* applique fn aux données les plus récentes puis enregistre (réessaie si quelqu'un a publié entre-temps) */
+function saveData(fn,msg,tries){tries=tries||0;
+ return getData().then(function(g){fn(g.data);return gh("PUT","/contents/data.json",{message:msg,content:b64utf8(JSON.stringify(g.data,null,1)),sha:g.sha,branch:C.branch}).then(function(){DATA=g.data;render()})})
+ .catch(function(e){if((e.status===409||e.status===422)&&tries<3)return saveData(fn,msg,tries+1);throw e})}
+function putFile(path,b64,msg){return gh("PUT","/contents/"+path.split("/").map(encodeURIComponent).join("/"),{message:msg,content:b64,branch:C.branch})}
+function delFile(path,msg){var p="/contents/"+path.split("#")[0].split("/").map(encodeURIComponent).join("/");
+ return gh("GET",p+"?ref="+C.branch).then(function(j){return gh("DELETE",p,{message:msg,sha:j.sha,branch:C.branch})}).catch(function(e){if(e.status!==404)throw e})}
+
+/* ---------- connexion ---------- */
+function showApp(on){$("login").hidden=on;$("app").hidden=!on;$("dot").className="dot"+(on?" on":"");$("who").textContent=on?"Connecté":"Non connecté";$("rinfo").textContent=on?C.owner+"/"+C.repo+" ("+C.branch+")":""}
+function connect(){
+ return gh("GET","").then(function(r){C.branch=C.branch||r.default_branch;if(r.permissions&&!r.permissions.push)throw new Error("Ce code d’accès ne permet pas de modifier le site.");return getData()})
+ .then(function(g){DATA=g.data;localStorage.setItem("acte-admin",JSON.stringify(C));showApp(true);render();$("toast").className=""})
+ .catch(function(e){showApp(false);toast(e.status===401||e.status===403||e.status===404?"Code d’accès incorrect ou expiré.":"Connexion impossible. Vérifie ta connexion internet.","err")})}
+var AUTO=(function(){var h=location.hostname.toLowerCase();if(!/\.github\.io$/.test(h))return null;var o=h.split(".")[0],r=location.pathname.split("/")[1];return{owner:o,repo:r&&!/\.html$/.test(r)?r:o+".github.io"}})();
+if(AUTO){C.owner=C.owner||AUTO.owner;C.repo=C.repo||AUTO.repo;$("adv").hidden=true}else $("adv").open=true;
+$("owner").value=C.owner||"";$("repo").value=C.repo||"";
+$("connect").onclick=function(){var b=this;C={owner:(AUTO?AUTO.owner:$("owner").value.trim()),repo:(AUTO?AUTO.repo:$("repo").value.trim()),token:$("token").value.trim()};
+ if(!C.token)return toast("Entre ton code d’accès.","err");if(!C.owner||!C.repo)return toast("Remplis les réglages avancés.","err");busy(b,true,"Connexion…");connect().then(function(){busy(b,false)})};
+$("logout").onclick=function(){localStorage.removeItem("acte-admin");C={};showApp(false);$("token").value=""};
+$("reload").onclick=function(){getData().then(function(g){DATA=g.data;render();toast("Données à jour.","ok")}).catch(function(e){toast(e.message,"err")})};
+if(C.token)connect();
+
+/* ---------- onglets ---------- */
+[].forEach.call(document.querySelectorAll(".tab"),function(t){t.onclick=function(){[].forEach.call(document.querySelectorAll(".tab"),function(u){u.setAttribute("aria-selected",u===t);$(u.dataset.p).hidden=u!==t})}});
+
+/* ---------- affichage ---------- */
+function allClasses(){return [].concat.apply([],DATA.classes||[]).filter(function(c){return c!=="Toutes"})}
+function render(){
+ if(!DATA)return;DATA.docs=DATA.docs||[];DATA.news=DATA.news||[];DATA.edt=DATA.edt||{};
+ var dl=$("clist");dl.innerHTML="";["Toutes"].concat(allClasses()).forEach(function(c){var o=el("option");o.value=c;dl.appendChild(o)});
+ $("nd").textContent=DATA.docs.length;$("nn").textContent=DATA.news.length;$("ne").textContent=Object.keys(DATA.edt).length;
+ // EDT en ligne
+ var L=$("el");L.innerHTML="";
+ Object.keys(DATA.edt).sort().forEach(function(c){var t=DATA.edt[c],n=JOURS.reduce(function(s,j){return s+((t[j]||[]).length)},0);
+  var r=el("div","it"),tx=el("div","t");tx.appendChild(el("b",null,c+(t._ex?" (exemple)":"")));tx.appendChild(el("small",null,n+" cours · "+(t.semaine?"semaine du "+fr(t.semaine):"sans date")+(t.pdf?" · PDF joint":"")));r.appendChild(tx);
+  var e=el("button","btn ghost","✏️ Modifier");e.onclick=function(){var cl={};cl[c]=JSON.parse(JSON.stringify(t));openEditor({semaine:t.semaine||"",classes:cl,pages:{},warnings:[],edit:true})};r.appendChild(e);
+  var d=el("button","btn red","Retirer");d.onclick=function(){if(!confirm("Retirer l’emploi du temps de "+c+" du site ?"))return;saveData(function(x){delete x.edt[c]},"EDT : retrait "+c).then(function(){toast(c+" retiré.","ok")}).catch(function(er){toast(er.message,"err")})};r.appendChild(d);L.appendChild(r)});
+ if(!L.children.length)L.appendChild(el("p","hint","Aucun emploi du temps en ligne."));
+ drawDocs();drawNews()}
+function drawDocs(){var L=$("dl"),q=$("dq").value.toLowerCase();L.innerHTML="";
+ DATA.docs.map(function(d,i){return[d,i]}).filter(function(p){var d=p[0];return !q||(d.n+" "+d.m+" "+d.c+" "+d.t).toLowerCase().indexOf(q)>-1}).sort(function(a,b){return (b[0].y||0)-(a[0].y||0)}).forEach(function(p){var d=p[0];
+  var r=el("div","it");r.dataset.t=d.t;var tx=el("div","t");tx.appendChild(el("b",null,d.n));tx.appendChild(el("small",null,[d.t,d.m,d.y,d.c].join(" · ")+(d.u?"":" · pas de fichier")));r.appendChild(tx);
+  if(d.u){var a=el("a","btn ghost","Ouvrir");a.href=d.u;a.target="_blank";r.appendChild(a)}
+  var x=el("button","btn red","Supprimer");x.onclick=function(){if(!confirm("Supprimer « "+d.n+" » ? Il sera retiré du site définitivement."))return;busy(x,true,"…");
+   (d.u&&d.u.indexOf("files/")===0?delFile(d.u,"Suppression "+d.u):Promise.resolve()).then(function(){return saveData(function(D){D.docs=D.docs.filter(function(o){return !(o.n===d.n&&o.u===d.u&&o.c===d.c)})},"Docs : retrait « "+d.n+" »")})
+   .then(function(){toast("Document supprimé.","ok")}).catch(function(e){busy(x,false);toast(e.message,"err")})};r.appendChild(x);L.appendChild(r)});
+ if(!L.children.length)L.appendChild(el("p","hint","Aucun document."))}
+$("dq").oninput=drawDocs;
+function drawNews(){var L=$("nl");L.innerHTML="";
+ DATA.news.slice().sort(function(a,b){return a.d<b.d?1:-1}).forEach(function(n){var r=el("div","it");r.dataset.t="news";var tx=el("div","t");tx.appendChild(el("b",null,n.t));tx.appendChild(el("small",null,n.k+" · "+n.c+" · "+fr(n.d)));r.appendChild(tx);
+  var x=el("button","btn red","Supprimer");x.onclick=function(){saveData(function(D){D.news=D.news.filter(function(o){return !(o.t===n.t&&o.d===n.d&&o.c===n.c)})},"Annonce retirée : "+n.t).then(function(){toast("Annonce supprimée.","ok")}).catch(function(e){toast(e.message,"err")})};r.appendChild(x);L.appendChild(r)});
+ if(!L.children.length)L.appendChild(el("p","hint","Aucune annonce."))}
+
+/* ---------- documents ---------- */
+$("dy").value=new Date().getFullYear();
+$("dadd").onclick=function(){var b=this,f=$("df").files[0],d={c:$("dc").value.trim(),t:$("dt").value,n:$("dn").value.trim(),m:$("dm").value.trim(),y:+$("dy").value||new Date().getFullYear(),u:""};
+ if(!d.c||!d.n||!d.m)return toast("Classe, matière et titre sont obligatoires.","err");
+ if(f&&f.size>25e6)return toast("Fichier trop lourd (max. 25 Mo).","err");
+ busy(b,true);var path=f?"files/docs/"+slug(d.c)+"/"+slug(d.t+" "+d.m+" "+d.n)+"-"+d.y+"-"+Date.now().toString(36)+".pdf":"";
+ (f?fileB64(f).then(function(x){return putFile(path,x,"Ajout : "+d.n+" ("+d.c+")")}):Promise.resolve())
+ .then(function(){d.u=path;return saveData(function(D){D.docs=D.docs||[];D.docs.push(d)},"Docs : ajout « "+d.n+" »")})
+ .then(function(){busy(b,false);toast("Document en ligne dans 1 à 2 minutes.","ok");$("dn").value="";$("df").value=""})
+ .catch(function(e){busy(b,false);toast(e.message,"err")})};
+
+/* ---------- annonces ---------- */
+$("nd2").value=today();
+$("nadd").onclick=function(){var b=this,n={c:$("nc").value.trim()||"Toutes",k:$("nk").value,t:$("nt").value.trim(),x:$("nx").value.trim(),d:$("nd2").value||today()};
+ if(!n.t)return toast("Il faut un titre.","err");busy(b,true);
+ saveData(function(D){D.news=D.news||[];D.news.push(n)},"Annonce : "+n.t).then(function(){busy(b,false);toast("Annonce publiée.","ok");$("nt").value="";$("nx").value=""}).catch(function(e){busy(b,false);toast(e.message,"err")})};
+
+/* ---------- emploi du temps : lecture du PDF ---------- */
+var pdfjsP=null;
+function pdfjs(){return pdfjsP||(pdfjsP=import("./vendor/pdf.min.mjs").then(function(m){m.GlobalWorkerOptions.workerSrc=new URL("vendor/pdf.worker.min.mjs",location.href).href;return m}))}
+var drop=$("drop");
+drop.onclick=function(){$("pdf").click()};drop.onkeydown=function(e){if(e.key==="Enter"||e.key===" ")$("pdf").click()};
+drop.ondragover=function(e){e.preventDefault();drop.classList.add("over")};drop.ondragleave=function(){drop.classList.remove("over")};
+drop.ondrop=function(e){e.preventDefault();drop.classList.remove("over");if(e.dataTransfer.files[0])readPdf(e.dataTransfer.files[0])};
+$("pdf").onchange=function(){if(this.files[0])readPdf(this.files[0])};
+function readPdf(f){XF=f;drop.querySelector("b").textContent="Lecture de « "+f.name+" »…";
+ f.arrayBuffer().then(function(buf){return pdfjs().then(function(lib){return extractEDT(lib,new Uint8Array(buf))})})
+ .then(function(r){drop.querySelector("b").textContent="✅ "+f.name;openEditor(r)})
+ .catch(function(e){drop.querySelector("b").textContent="Glisse le PDF ici";toast("Lecture impossible : "+e.message,"err")})}
+
+function slotRow(c,host){var r=el("div","sl");["debut","fin","matiere","salle","prof"].forEach(function(k,i){var x=el("input");x.value=c[i]||"";x.placeholder=["08:00","10:00","Matière","Salle","Enseignant"][i];x.dataset.k=i;r.appendChild(x)});
+ var d=el("button","x","×");d.title="Supprimer ce cours";d.onclick=function(){r.remove()};r.appendChild(d);host.appendChild(r)}
+function openEditor(r){X=r;$("xs").hidden=false;$("wk").value=r.semaine||"";
+ var names=Object.keys(r.classes);$("xinfo").textContent=r.edit?"Modification de "+names[0]:names.length+" classe(s) trouvée(s) dans le PDF.";
+ $("annonce").checked=!r.edit;$("pub").textContent=r.edit?"💾 Enregistrer":"🚀 Publier sur le site";
+ var W=$("xw");W.innerHTML="";if(r.warnings&&r.warnings.length){var w=el("div","warn");w.textContent="⚠️ "+r.warnings.join(" — ");W.appendChild(w)}
+ var L=$("xl");L.innerHTML="";
+ names.forEach(function(c){var t=r.classes[c],n=JOURS.reduce(function(s,j){return s+((t[j]||[]).length)},0);
+  var det=el("details","cls");det.dataset.c=c;if(r.edit)det.open=true;var su=el("summary");var ck=el("input");ck.type="checkbox";ck.checked=true;ck.onclick=function(e){e.stopPropagation()};
+  su.appendChild(ck);su.appendChild(el("span","c",c));su.appendChild(el("span","m",n+" cours"+(r.pages[c]?" · page "+r.pages[c]:"")+" · cliquer pour vérifier"));det.appendChild(su);
+  JOURS.forEach(function(j){var dv=el("div","day");dv.dataset.j=j;dv.appendChild(el("h3",null,{Lun:"Lundi",Mar:"Mardi",Mer:"Mercredi",Jeu:"Jeudi",Ven:"Vendredi",Sam:"Samedi"}[j]));
+   var h=el("div");dv.appendChild(h);(t[j]||[]).forEach(function(cr){slotRow(cr,h)});var a=el("button","add","+ ajouter un cours");a.onclick=function(){slotRow(["","","","",""],h)};dv.appendChild(a);det.appendChild(dv)});
+  L.appendChild(det)});
+ $("xs").scrollIntoView({behavior:"smooth",block:"start"})}
+function readEditor(){var out={};[].forEach.call($("xl").querySelectorAll("details.cls"),function(det){if(!det.querySelector("summary input").checked)return;var t={};
+ [].forEach.call(det.querySelectorAll(".day"),function(dv){var l=[];[].forEach.call(dv.querySelectorAll(".sl"),function(r){var v=[].map.call(r.querySelectorAll("input"),function(i){return i.value.trim()});if(v[2])l.push(v)});
+  l.sort(function(a,b){return a[0]<b[0]?-1:1});if(l.length)t[dv.dataset.j]=l});out[det.dataset.c]=t});return out}
+
+$("pub").onclick=function(){var b=this,cl=readEditor(),names=Object.keys(cl),wk=$("wk").value;
+ if(!names.length)return toast("Aucune classe cochée.","err");
+ var bad=[];names.forEach(function(c){JOURS.forEach(function(j){(cl[c][j]||[]).forEach(function(s){if(!/^\d{2}:\d{2}$/.test(s[0])||!/^\d{2}:\d{2}$/.test(s[1]))bad.push(c+" "+j+" "+s[2])})})});
+ if(bad.length)return toast("Heure invalide (format 08:00) : "+bad.slice(0,3).join(", "),"err");
+ busy(b,true,"Publication…");var pdfPath="";
+ var up=(!X.edit&&XF)?fileB64(XF).then(function(x){pdfPath="files/edt/edt-"+(wk||today())+"-"+Date.now().toString(36)+".pdf";return putFile(pdfPath,x,"EDT : PDF semaine du "+fr(wk))}):Promise.resolve();
+ up.then(function(){return saveData(function(D){D.edt=D.edt||{};
+   Object.keys(D.edt).forEach(function(c){if(D.edt[c]._ex)delete D.edt[c]}); // retire les exemples
+   names.forEach(function(c){var old=D.edt[c]||{},n=cl[c];n.semaine=wk||old.semaine||"";
+    n.pdf=X.edit?(old.pdf||""):(pdfPath?pdfPath+(X.pages[c]?"#page="+X.pages[c]:""):"");D.edt[c]=n});
+   // nouvelles classes ajoutées à la liste du site
+   D.classes=D.classes||[["Toutes"]];var known=[].concat.apply([],D.classes),nouv=names.filter(function(c){return known.indexOf(c)<0}).sort();
+   if(nouv.length){var g=D.classes.filter(function(g){return g.some(function(c){return /^IC/.test(c)})})[0];if(g&&nouv.every(function(c){return /^IC/.test(c)}))nouv.forEach(function(c){g.push(c)});else D.classes.push(nouv);
+    D.classes.forEach(function(g){g.sort(function(a,b){return a==="Toutes"?-1:b==="Toutes"?1:a.localeCompare(b,"fr",{numeric:true})})})}
+   if($("annonce").checked){D.news=D.news||[];D.news.push({c:"Toutes",k:"Emploi du temps",t:"Emploi du temps de la semaine du "+fr(wk)+" publié",x:"Classes : "+names.join(", ")+".",d:today()})}
+  },X.edit?"EDT : modification "+names.join(", "):"EDT : semaine du "+fr(wk)+" ("+names.length+" classes)")})
+ .then(function(){busy(b,false);toast("Emploi du temps publié. Visible sur le site dans 1 à 2 minutes.","ok");$("xs").hidden=true;drop.querySelector("b").textContent="Glisse le PDF ici";$("pdf").value="";XF=null})
+ .catch(function(e){busy(b,false);toast(e.message,"err")})};
+</script>
+</body>
+</html>
