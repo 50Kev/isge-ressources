@@ -5,7 +5,8 @@
    "1ATC FI",
    "2AEI",
    "2ARIT",
-   "2AMI"
+   "2AMI",
+   "2ATC FI"
   ],
   [
    "ITRST",
@@ -25,43 +26,163 @@
  "docs": [
   {
    "c": "1ATC FI",
-   "t": "TD",
-   "n": "Codage et arithmétique binaire",
-   "m": "Électronique numérique",
-   "y": 2025,
-   "u": ""
+   "t": "Cours",
+   "n": "Carte mémoire de mathématiques (rappels de Terminale D)",
+   "m": "Mathématiques",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-mathematiques-carte-memoire-de-mathematiques-rappels-de-terminale-d.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Recueil des devoirs 1ATC FI 2021-2022",
+   "m": "Toutes matières",
+   "y": 2022,
+   "u": "files/docs/1atc-fi/ancien-sujet-toutes-matieres-recueil-des-devoirs-1atc-fi-2021-2022-2022.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoirs de l’année 2021-2022 (1ATC A)",
+   "m": "Toutes matières",
+   "y": 2022,
+   "u": "files/docs/1atc-fi/ancien-sujet-toutes-matieres-devoirs-de-lannee-2021-2022-1atc-a-2022.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir n°1 d’électricité générale",
+   "m": "Électricité générale",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-electricite-generale-devoir-n1-delectricite-generale-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir n°2 d’électricité générale",
+   "m": "Électricité générale",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-electricite-generale-devoir-n2-delectricite-generale-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Session de rattrapage d’électricité générale",
+   "m": "Électricité générale",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-electricite-generale-session-de-rattrapage-delectricite-generale-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir d’électrotechnique (triphasé, transformateurs)",
+   "m": "Électrotechnique",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-electrotechnique-devoir-delectrotechnique-triphase-transformateurs-2024.pdf"
   },
   {
    "c": "1ATC FI",
    "t": "TD",
-   "n": "Algèbre de Boole et Karnaugh",
-   "m": "Électronique numérique",
+   "n": "Devoir de maison : moteur à courant continu (1ATC A)",
+   "m": "Électrotechnique",
    "y": 2025,
-   "u": ""
+   "u": "files/docs/1atc-fi/td-electrotechnique-devoir-de-maison-moteur-a-courant-continu-1atc-a-2025.pdf"
   },
   {
-   "c": "2AEI",
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "Devoir de maison 2 : transformateur monophasé (1ATC A)",
+   "m": "Électrotechnique",
+   "y": 2025,
+   "u": "files/docs/1atc-fi/td-electrotechnique-devoir-de-maison-2-transformateur-monophase-1atc-a-2025.pdf"
+  },
+  {
+   "c": "1ATC FI",
    "t": "Ancien sujet",
-   "n": "Examen de mathématiques (Fourier, Laplace)",
+   "n": "Devoir n°2 d’électronique de puissance",
+   "m": "Électronique de puissance",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-electronique-de-puissance-devoir-n2-delectronique-de-puissance-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Contrôle de connaissances en technologie",
+   "m": "Technologie électrique",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-technologie-electrique-controle-de-connaissances-en-technologie-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Évaluation de maintenance industrielle",
+   "m": "Maintenance industrielle",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-maintenance-industrielle-evaluation-de-maintenance-industrielle-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir d’initiation aux réseaux informatiques",
+   "m": "Réseaux informatiques",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-reseaux-informatiques-devoir-dinitiation-aux-reseaux-informatiques-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "DS de bases des télécommunications (1ATC RIT)",
+   "m": "Télécommunications",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-telecommunications-ds-de-bases-des-telecommunications-1atc-rit-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "DS n°1 de gestion et économie d’entreprise",
+   "m": "Gestion et économie d’entreprise",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-gestion-et-economie-dentreprise-ds-n1-de-gestion-et-economie-dentre-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir de mathématiques : algèbre 1",
    "m": "Mathématiques",
    "y": 2024,
-   "u": ""
+   "u": "files/docs/1atc-fi/ancien-sujet-mathematiques-devoir-de-mathematiques-algebre-1-2024.pdf"
   },
   {
-   "c": "2AEI",
-   "t": "Corrigé",
-   "n": "Transformée en Z, corrigé détaillé",
+   "c": "1ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir de mathématiques : algèbre 2",
    "m": "Mathématiques",
-   "y": 2025,
-   "u": ""
+   "y": 2024,
+   "u": "files/docs/1atc-fi/ancien-sujet-mathematiques-devoir-de-mathematiques-algebre-2-2024.pdf"
   },
   {
-   "c": "IC1-A",
+   "c": "2ATC FI",
+   "t": "Ancien sujet",
+   "n": "DS n°1 de mathématiques générales",
+   "m": "Mathématiques",
+   "y": 2026,
+   "u": "files/docs/2atc-fi/ancien-sujet-mathematiques-ds-n1-de-mathematiques-generales-2026.pdf"
+  },
+  {
+   "c": "1ATC FI",
    "t": "Cours",
-   "n": "Introduction à MATLAB et Simulink",
-   "m": "Automatique",
-   "y": 2025,
-   "u": ""
+   "n": "Formulaire de thermodynamique",
+   "m": "Thermodynamique",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-thermodynamique-formulaire-de-thermodynamique.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Résumé de cours : transferts thermiques (rayonnement)",
+   "m": "Transferts thermiques",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-transferts-thermiques-resume-de-cours-transferts-thermiques-rayonnement.pdf"
   }
  ],
  "edt": {

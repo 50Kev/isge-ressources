@@ -68,6 +68,14 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ab);box-
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--ak);color:#fff;padding:12px 20px;border-radius:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .3s;z-index:50;max-width:90vw}
 #toast.on{transform:translateX(-50%)}#toast.err{background:var(--red)}#toast.ok{background:#2f7d1a}
 .spin{width:16px;height:16px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+.bulk{width:100%;border-collapse:separate;border-spacing:0 6px;margin-top:10px}
+.bulk td{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px}
+.bulk td:first-child{border-left:1px solid var(--line);border-radius:10px 0 0 10px}.bulk td:last-child{border-right:1px solid var(--line);border-radius:0 10px 10px 0;text-align:center;width:34px}
+.bulk input,.bulk select{width:100%;padding:7px 8px;font-size:14px;border-radius:8px}
+.bulk .fn{font-size:12px;color:var(--mute);word-break:break-all;max-width:180px}
+.bulk th{font-size:12px;color:var(--mute);text-align:left;padding:0 6px}
+.bar2{height:10px;border-radius:99px;background:#eee;overflow:hidden;margin-top:12px}.bar2 i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ab),var(--ag),var(--ay));transition:width .3s}
+.bwrap{overflow-x:auto}
 [hidden]{display:none!important}
 @media (max-width:700px){.sl{grid-template-columns:1fr 1fr;}.sl input:nth-child(3),.sl input:nth-child(4),.sl input:nth-child(5){grid-column:span 2}.tr h1{font-size:22px}}
 </style>
@@ -133,6 +141,17 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ab);box-
    <label style="margin-top:12px">Titre<input id="dn" placeholder="ex. Examen final, session 1"></label>
    <label style="margin-top:12px">Fichier PDF<input id="df" type="file" accept="application/pdf"></label>
    <div class="row"><button class="btn y" id="dadd">⬆️ Envoyer le document</button><span class="hint" style="margin:0">Max. 25 Mo par fichier.</span></div>
+  </div>
+  <div class="card">
+   <h2><span class="ic b">📦</span>Importer un lot de documents</h2>
+   <p class="hint">Sélectionne plusieurs PDF d’un coup (Ctrl+A dans le dossier). Les fiches se remplissent toutes seules : vérifie-les, puis envoie tout.</p>
+   <div class="drop" id="bdrop" tabindex="0"><div class="big">📦</div><b>Glisse les fichiers ici</b><span class="hint">ou clique pour les choisir</span><input type="file" id="bfiles" accept=".pdf,.json,application/pdf,application/json" multiple hidden></div>
+   <div id="bzone" hidden>
+    <div class="row" style="margin-top:12px"><label style="flex-direction:row;align-items:center;gap:8px;color:var(--ink)" id="bexl"><input type="checkbox" id="bex" checked> Retirer les exemples « Bientôt » du site</label></div>
+    <div class="bwrap"><table class="bulk"><thead><tr><th></th><th>Fichier</th><th>Classe</th><th>Type</th><th>Matière</th><th>Titre</th><th>Année</th><th></th></tr></thead><tbody id="blist"></tbody></table></div>
+    <div class="bar2" id="bbar" hidden><i></i></div>
+    <div class="row"><button class="btn y" id="bsend">⬆️ Tout envoyer</button><span class="hint" id="binfo" style="margin:0"></span></div>
+   </div>
   </div>
   <div class="card"><h2><span class="ic k">🗃️</span>Documents en ligne</h2><input id="dq" placeholder="Filtrer…" style="width:100%;margin-top:8px"><div class="list" id="dl"></div></div>
  </section>
@@ -252,6 +271,55 @@ $("dadd").onclick=function(){var b=this,f=$("df").files[0],d={c:$("dc").value.tr
  .then(function(){d.u=path;return saveData(function(D){D.docs=D.docs||[];D.docs.push(d)},"Docs : ajout « "+d.n+" »")})
  .then(function(){busy(b,false);toast("Document en ligne dans 1 à 2 minutes.","ok");$("dn").value="";$("df").value=""})
  .catch(function(e){busy(b,false);toast(e.message,"err")})};
+
+
+/* ---------- import en lot ---------- */
+var BF=[];
+function guess(name){var b=name.replace(/\.pdf$/i,"").replace(/^\d+[-_ ]/,""),l=b.toLowerCase(),y=(b.match(/20\d\d/g)||[]).pop()||"";
+ var t=/corrig/.test(l)?"Corrigé":/(^|[^a-z])td([^a-z]|$)|devoir[-_ ]de[-_ ]maison|travaux/.test(l)?"TD":/cours|formulaire|resum|fiche|memoire|mémoire/.test(l)?"Cours":"Ancien sujet";
+ var M=[["electricit","Électricité générale"],["electrotech","Électrotechnique"],["puissance","Électronique de puissance"],["electron","Électronique"],["reseau","Réseaux informatiques"],["telecom","Télécommunications"],["algebre","Mathématiques"],["analyse","Mathématiques"],["math","Mathématiques"],["thermo","Thermodynamique"],["transfert","Transferts thermiques"],["maintenance","Maintenance industrielle"],["econom","Gestion et économie d’entreprise"],["gestion","Gestion et économie d’entreprise"],["technolog","Technologie électrique"],["automat","Automatique"],["anglais","Anglais"],["physique","Physique"],["informatique","Informatique"],["java","Programmation"],["program","Programmation"]];
+ var n=l.normalize("NFD").replace(/[̀-ͯ]/g,""),m="";M.some(function(x){if(n.indexOf(x[0])>-1){m=x[1];return true}});
+ var c=(b.match(/(1|2)\s*-?\s*a\s*-?\s*(tc|ei|rit|mi)/i)||[])[0]?"1ATC FI":"";
+ var titre=b.replace(/[-_]+/g," ").replace(/\s+/g," ").trim();titre=titre.charAt(0).toUpperCase()+titre.slice(1);
+ return{c:c,t:t,m:m,n:titre,y:y?+y:""}}
+function bRow(f,d){var tr=el("tr");tr._f=f;
+ var ck=el("input");ck.type="checkbox";ck.checked=true;var td=el("td");td.appendChild(ck);tr.appendChild(td);
+ tr.appendChild(el("td","fn",f.name+" · "+Math.round(f.size/1024)+" Ko"));
+ [["c","input",d.c],["t","select",d.t],["m","input",d.m],["n","input",d.n],["y","input",d.y]].forEach(function(k){var td=el("td"),x=el(k[1]);
+  if(k[1]==="select")["Ancien sujet","TD","Corrigé","Cours"].forEach(function(o){var op=el("option",null,o);x.appendChild(op)});
+  if(k[0]==="c")x.setAttribute("list","clist");if(k[0]==="y"){x.type="number";x.style.width="80px"}x.value=k[2]==null?"":k[2];x.dataset.k=k[0];td.appendChild(x);tr.appendChild(td)});
+ tr.appendChild(el("td","st",f.size>25e6?"⚠️":""));if(f.size>25e6){ck.checked=false;tr.title="Trop lourd (max. 25 Mo)"}
+ $("blist").appendChild(tr)}
+function bLoad(files){files=[].slice.call(files);var man=files.filter(function(f){return /\.json$/i.test(f.name)})[0],pdfs=files.filter(function(f){return /\.pdf$/i.test(f.name)});
+ if(!pdfs.length)return toast("Aucun PDF dans la sélection.","err");
+ (man?man.text().then(function(t){try{return JSON.parse(t).docs||[]}catch(e){toast("Fiche du lot illisible, je devine à partir des noms.","err");return[]}}):Promise.resolve([])).then(function(md){
+  $("blist").innerHTML="";BF=pdfs.sort(function(a,b){return a.name.localeCompare(b.name,"fr",{numeric:true})});
+  BF.forEach(function(f){var d=md.filter(function(x){return x.f===f.name})[0]||guess(f.name);bRow(f,d)});
+  var ex=DATA.docs.some(function(d){return !d.u});$("bexl").hidden=!ex;
+  $("bzone").hidden=false;$("binfo").textContent=BF.length+" fichier(s)"+(md.length?" · fiches remplies automatiquement":"");$("bsend").disabled=false;$("bbar").hidden=true})}
+var bd=$("bdrop");bd.onclick=function(){$("bfiles").click()};bd.onkeydown=function(e){if(e.key==="Enter"||e.key===" ")$("bfiles").click()};
+bd.ondragover=function(e){e.preventDefault();bd.classList.add("over")};bd.ondragleave=function(){bd.classList.remove("over")};
+bd.ondrop=function(e){e.preventDefault();bd.classList.remove("over");bLoad(e.dataTransfer.files)};
+$("bfiles").onchange=function(){bLoad(this.files);this.value=""};
+$("bsend").onclick=function(){var b=this,rows=[].filter.call($("blist").children,function(tr){return tr.querySelector("input[type=checkbox]").checked&&!tr._done});
+ if(!rows.length)return toast("Rien à envoyer.","err");
+ var bad=rows.filter(function(tr){var v=function(k){return tr.querySelector('[data-k="'+k+'"]').value.trim()};return !v("c")||!v("m")||!v("n")});
+ if(bad.length)return toast(bad.length+" fiche(s) incomplète(s) : classe, matière et titre sont obligatoires.","err");
+ b.disabled=true;var ok=[],i=0,bar=$("bbar");bar.hidden=false;
+ function next(){if(i>=rows.length)return finish();var tr=rows[i++],v=function(k){return tr.querySelector('[data-k="'+k+'"]').value.trim()},st=tr.querySelector(".st");
+  var d={c:v("c"),t:v("t"),n:v("n"),m:v("m"),y:v("y")?+v("y"):"",u:""};
+  d.u="files/docs/"+slug(d.c)+"/"+slug(d.t+" "+d.m+" "+d.n)+(d.y?"-"+d.y:"")+"-"+Date.now().toString(36)+".pdf";
+  st.textContent="⏳";$("binfo").textContent="Envoi "+i+"/"+rows.length+" : "+d.n;
+  fileB64(tr._f).then(function(x){return putFile(d.u,x,"Ajout : "+d.n+" ("+d.c+")")}).then(function(){st.textContent="✅";tr._done=true;ok.push(d)})
+  .catch(function(e){st.textContent="❌";st.title=e.message}).then(function(){bar.firstChild.style.width=Math.round(i/rows.length*100)+"%";next()})}
+ function finish(){if(!ok.length){b.disabled=false;return toast("Aucun fichier n’a pu être envoyé.","err")}
+  var rm=!$("bexl").hidden&&$("bex").checked;
+  saveData(function(D){D.docs=D.docs||[];if(rm)D.docs=D.docs.filter(function(x){return x.u});ok.forEach(function(d){D.docs.push(d)});
+   D.classes=D.classes||[["Toutes"]];var known=[].concat.apply([],D.classes);ok.forEach(function(d){if(known.indexOf(d.c)<0){known.push(d.c);var g=D.classes.filter(function(g){return g.some(function(c){return c!=="Toutes"&&c.slice(0,2)===d.c.slice(0,2)})})[0]||D.classes[0];g.push(d.c)}})},
+   "Docs : ajout de "+ok.length+" document(s) en lot")
+  .then(function(){var ko=rows.length-ok.length;$("binfo").textContent=ok.length+" document(s) en ligne"+(ko?" · "+ko+" échec(s) : clique « Tout envoyer » pour réessayer":"");b.disabled=!ko;toast(ok.length+" document(s) ajoutés. Visibles sur le site dans 1 à 2 minutes.","ok")})
+  .catch(function(e){b.disabled=false;toast(e.message,"err")})}
+ next()};
 
 /* ---------- annonces ---------- */
 $("nd2").value=today();
