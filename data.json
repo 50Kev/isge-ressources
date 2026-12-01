@@ -65,57 +65,704 @@
   }
  ],
  "edt": {
-  "1ATC FI": {
-   "_ex": 1,
+  "IC1-A": {
    "Lun": [
     [
-     "08:00",
-     "10:00",
-     "Électronique numérique",
-     "Salle 1"
+     "07:30",
+     "09:30",
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
     ],
     [
-     "10:15",
+     "10:00",
      "12:15",
-     "Mathématiques",
-     "Salle 1"
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "TD AB - Bases de l'électronique",
+     "Salle IC1",
+     "M. DJIGUEMDE Anselme"
     ]
    ],
    "Mar": [
     [
-     "08:00",
+     "14:00",
+     "18:00",
+     "TP - Bases de l'électronique",
+     "Labo de technologies",
+     "M. DJIGUEMDE Anselme"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "TD - AB Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
      "10:00",
-     "Informatique",
-     "Salle info"
+     "12:15",
+     "TD - AB Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais 3",
+     "Salle IC1",
+     "Dr MALGOUBRI Harrouna"
+    ]
+   ],
+   "Sam": [
+    [
+     "15:00",
+     "18:00",
+     "DS LCS",
+     "Salle IC1",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=1"
+  },
+  "IC1-B": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "TD AB - Bases de l'électronique",
+     "Salle IC1",
+     "M. DJIGUEMDE Anselme"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "TD - BC Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD - BC Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais",
+     "Annexe A3",
+     "M. NANGO Missiri"
     ]
    ],
    "Mer": [
     [
-     "10:00",
-     "12:00",
-     "Physique",
-     "Salle 2"
+     "14:00",
+     "18:00",
+     "TP - Bases de l'électronique",
+     "Labo de technologies",
+     "M. DJIGUEMDE Anselme"
     ]
-   ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "TD - AB Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD - AB Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais",
+     "Salle IC1",
+     "M. NANGO Missiri"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ]
+   ],
+   "Sam": [
+    [
+     "15:00",
+     "18:00",
+     "DS LCS",
+     "Salle IC1",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=2"
   },
-  "2AEI": {
-   "_ex": 1,
+  "IC1-C": {
    "Lun": [
     [
-     "08:00",
+     "07:30",
+     "09:30",
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
+    ],
+    [
      "10:00",
-     "Automatique",
-     "Salle 3"
+     "12:15",
+     "Programmation Java",
+     "Salle IC1",
+     "M. NAGALO Alexis"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "TD - BC Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD - BC Electromagnétisme",
+     "Salle IC1",
+     "Dr ZAIDA Justin"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais 1",
+     "Salle IC1",
+     "M. OUEDRAOGO Dramane"
+    ]
+   ],
+   "Mer": [
+    [
+     "14:00",
+     "18:00",
+     "Anglais 1",
+     "Salle IC1",
+     "M. OUEDRAOGO Dramane"
     ]
    ],
    "Jeu": [
     [
      "14:00",
-     "17:00",
-     "TP MATLAB",
-     "Labo"
+     "18:00",
+     "TP - Bases de l'électronique",
+     "Labo de technologies",
+     "M. DJIGUEMDE Anselme"
     ]
-   ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique de communication",
+     "Salle IC1",
+     "M. BAMOGO Abdoulazize"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais 1",
+     "Annexe A3",
+     "M. OUEDRAOGO Dramane"
+    ]
+   ],
+   "Sam": [
+    [
+     "15:00",
+     "18:00",
+     "DS LCS",
+     "Salle IC1",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=3"
+  },
+  "IC2-A": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ],
+    [
+     "14:00",
+     "16:00",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "TP - CAN/CNA",
+     "Labo de technologie",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TP - CAN/CNA",
+     "Labo de technologie",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "TP - Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=4"
+  },
+  "IC2-B": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ],
+    [
+     "14:00",
+     "16:00",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Mer": [
+    [
+     "14:00",
+     "18:00",
+     "TP - Traitement de signal",
+     "Salle 5",
+     "M. BONKOUNGOU Dramane"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Anglais 3",
+     "Salle 5",
+     "Dr MALGOUBRI Harrouna"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "TP - Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TP - Automatique",
+     "Salle 5",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "TP - CAN/CNA",
+     "Labo de technologie",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Production et conversion de l'énergie",
+     "Salle 5",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=5"
+  },
+  "IC3-GSE": {
+   "Lun": [
+    [
+     "14:00",
+     "19:00",
+     "Efficacité Energétique",
+     "Salle IC3",
+     "M. ROUAMBA Abdoul Rachid"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "Mer": [
+    [
+     "14:00",
+     "18:00",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Energy Storage and Smart Grid",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ]
+   ],
+   "Ven": [
+    [
+     "14:00",
+     "19:00",
+     "Efficacité Energétique",
+     "Salle IC3",
+     "M. ROUAMBA Abdoul Rachid"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Eco-conception",
+     "Salle IC3",
+     "Dr COMPAORE Ulrich Landry"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Eco-conception",
+     "Salle IC3",
+     "Dr COMPAORE Ulrich Landry"
+    ],
+    [
+     "13:00",
+     "17:00",
+     "Eco-conception",
+     "Salle IC3",
+     "Dr COMPAORE Ulrich Landry"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=6"
+  },
+  "IC3-GSN": {
+   "Mar": [
+    [
+     "14:00",
+     "18:00",
+     "Gestion des risques informatiques",
+     "Annexe A4",
+     "M. ZONGO Constantin"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Installations solaire Photovoltaïque",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Installations solaire Photovoltaïque",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Gestion des risques informatiques",
+     "Annexe A4",
+     "M. ZONGO Constantin"
+    ]
+   ],
+   "Jeu": [
+    [
+     "15:00",
+     "18:00",
+     "DS - SDSI",
+     "Annexe A4",
+     "M. BADO Noel"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Installations solaire Photovoltaïque",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Installations solaire Photovoltaïque",
+     "Salle IC3",
+     "Dr TSUANYO David"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Gestion des risques informatiques",
+     "Salle IC3",
+     "M. ZONGO Constantin"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=7"
   }
  },
  "news": [
@@ -139,6 +786,13 @@
    "t": "Exemple : emploi du temps de la semaine publié",
    "x": "À remplacer par une vraie annonce.",
    "d": "2026-11-22"
+  },
+  {
+   "c": "Toutes",
+   "k": "Emploi du temps",
+   "t": "Emploi du temps de la semaine du 30/11/2026 publié",
+   "x": "Classes : IC1-A, IC1-B, IC1-C, IC2-A, IC2-B, IC3-GSE, IC3-GSN.",
+   "d": "2026-12-01"
   }
  ]
 }
