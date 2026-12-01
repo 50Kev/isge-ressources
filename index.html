@@ -232,6 +232,8 @@ var R=[
 ];
 var G=[["Toutes","1ATC FI","2AEI","2ARIT","2AMI"],["ITRST","ITMSI","ITISE"],["IC1-A","IC1-B","IC1-C","IC2-A","IC2-B","IC3-GSE","IC3-GSN"]];
 var $=function(i){return document.getElementById(i)};
+// Groupes : un document marqué "2ATC FI" vaut pour toutes les classes de 2e année
+var GRP={"2ATC FI":["2AEI","2ARIT","2AMI"]};function inG(c,k){var g=GRP[c];return !!g&&g.indexOf(k)>-1}
 var cls="Toutes",type="Tous";
 if(PARTI)$("parti").textContent=PARTI;else $("parti").innerHTML='<span class="tbd">Nom du parti à venir</span>';
 function chip(label,on,fn){var b=document.createElement("button");b.className="chip";b.setAttribute("aria-pressed",on);b.textContent=label;b.onclick=fn;return b}
@@ -241,7 +243,7 @@ nav();
 ["Tous","Ancien sujet","TD","Corrigé","Cours"].forEach(function(v){$("types").appendChild(chip(v,v==="Tous",function(){type=v;[].forEach.call($("types").children,function(c){c.setAttribute("aria-pressed",c.textContent===v)});draw()}))});
 function draw(){
  var q=$("q").value.toLowerCase().trim(),L=$("list");L.innerHTML="";
- var res=R.filter(function(r){return (cls==="Toutes"||r.c===cls)&&(type==="Tous"||r.t===type)&&(!q||(r.n+" "+r.m).toLowerCase().indexOf(q)>-1)}).sort(function(a,b){return b.y-a.y});
+ var res=R.filter(function(r){return (cls==="Toutes"||r.c===cls||inG(r.c,cls))&&(type==="Tous"||r.t===type)&&(!q||(r.n+" "+r.m).toLowerCase().indexOf(q)>-1)}).sort(function(a,b){return b.y-a.y});
  $("count").textContent=(cls==="Toutes"?"Toutes les classes":cls)+" : "+res.length+" document"+(res.length>1?"s":"");
  if(!res.length){L.innerHTML='<div class="empty">Aucun document pour l’instant.</div>';return}
  res.forEach(function(r){var d=document.createElement("div");d.className="row";d.dataset.t=r.t;
@@ -279,7 +281,7 @@ function edt(){var t=T[cls],dy=$("days"),L=$("edtl");dy.innerHTML="";L.innerHTML
   r.appendChild(mk("time",null,c[0]+"\n"+c[1]));b.appendChild(mk("h3",null,c[2]));b.appendChild(mk("p",null,[c[3],c[4]].filter(Boolean).join(" · ")));r.appendChild(b);L.appendChild(r)})}
 var seen="";try{seen=localStorage.getItem("seen")||""}catch(e){}
 function news(){var L=$("newsl");L.innerHTML="";
- var a=N.filter(function(n){return cls==="Toutes"||n.c==="Toutes"||n.c===cls}).sort(function(x,y){return x.d<y.d?1:-1});
+ var a=N.filter(function(n){return cls==="Toutes"||n.c==="Toutes"||n.c===cls||inG(n.c,cls)}).sort(function(x,y){return x.d<y.d?1:-1});
  var nb=a.filter(function(n){return n.d>seen}).length;
  $("bd").textContent=nb;$("bd").hidden=!nb;$("newsc").textContent=nb?nb+" nouveau"+(nb>1?"x":""):"";
  if(!a.length)L.appendChild(mk("div","empty","Rien de nouveau pour l’instant."));
@@ -294,6 +296,7 @@ var W=["emplois du temps","sujets","TD","corrigés"],wi=0,WC=["#8fdc4f","#ffc94a
 if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))setInterval(function(){var r=$("rw");r.classList.add("out");setTimeout(function(){wi=(wi+1)%W.length;r.textContent=W[wi];r.style.color=WC[wi];r.style.textShadow="0 0 24px "+WC[wi]+"aa";r.classList.remove("out")},350)},2400);
 // ===== Données : data.json (géré par admin.html) ; les tableaux ci-dessus servent de secours =====
 fetch("data.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;
+ if(d.groupes)GRP=d.groupes;
  if(d.classes&&d.classes.length){G=d.classes;ALL=[].concat.apply([],G);if(ALL.indexOf(cls)<0)cls="Toutes";nav()}
  R=d.docs||[];T=d.edt||{};N=d.news||[];if(d.tips&&d.tips.length){TIPS=d.tips;$("tipl").innerHTML="";TIPS.forEach(function(t){var c=mk("div","tip");c.appendChild(mk("b",null,t[0]));c.appendChild(mk("h3",null,t[1]));c.appendChild(mk("p",null,t[2]));$("tipl").appendChild(c)})}$("tips").hidden=!TIPS.length;
  draw()}).catch(function(){});

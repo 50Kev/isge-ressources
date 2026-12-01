@@ -5,8 +5,7 @@
    "1ATC FI",
    "2AEI",
    "2ARIT",
-   "2AMI",
-   "2ATC FI"
+   "2AMI"
   ],
   [
    "ITRST",
@@ -894,5 +893,12 @@
    "x": "Classes : IC1-A, IC1-B, IC1-C, IC2-A, IC2-B, IC3-GSE, IC3-GSN.",
    "d": "2026-12-01"
   }
- ]
+ ],
+ "groupes": {
+  "2ATC FI": [
+   "2AEI",
+   "2ARIT",
+   "2AMI"
+  ]
+ }
 }

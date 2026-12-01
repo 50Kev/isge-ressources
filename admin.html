@@ -234,7 +234,7 @@ if(C.token)connect();
 [].forEach.call(document.querySelectorAll(".tab"),function(t){t.onclick=function(){[].forEach.call(document.querySelectorAll(".tab"),function(u){u.setAttribute("aria-selected",u===t);$(u.dataset.p).hidden=u!==t})}});
 
 /* ---------- affichage ---------- */
-function allClasses(){return [].concat.apply([],DATA.classes||[]).filter(function(c){return c!=="Toutes"})}
+function allClasses(){return [].concat.apply([],DATA.classes||[]).filter(function(c){return c!=="Toutes"}).concat(Object.keys(DATA.groupes||{}))}
 function render(){
  if(!DATA)return;DATA.docs=DATA.docs||[];DATA.news=DATA.news||[];DATA.edt=DATA.edt||{};
  var dl=$("clist");dl.innerHTML="";["Toutes"].concat(allClasses()).forEach(function(c){var o=el("option");o.value=c;dl.appendChild(o)});
@@ -315,7 +315,7 @@ $("bsend").onclick=function(){var b=this,rows=[].filter.call($("blist").children
  function finish(){if(!ok.length){b.disabled=false;return toast("Aucun fichier n’a pu être envoyé.","err")}
   var rm=!$("bexl").hidden&&$("bex").checked;
   saveData(function(D){D.docs=D.docs||[];if(rm)D.docs=D.docs.filter(function(x){return x.u});ok.forEach(function(d){D.docs.push(d)});
-   D.classes=D.classes||[["Toutes"]];var known=[].concat.apply([],D.classes);ok.forEach(function(d){if(known.indexOf(d.c)<0){known.push(d.c);var g=D.classes.filter(function(g){return g.some(function(c){return c!=="Toutes"&&c.slice(0,2)===d.c.slice(0,2)})})[0]||D.classes[0];g.push(d.c)}})},
+   D.classes=D.classes||[["Toutes"]];var known=[].concat.apply([],D.classes).concat(Object.keys(D.groupes||{}));ok.forEach(function(d){if(known.indexOf(d.c)<0){known.push(d.c);var g=D.classes.filter(function(g){return g.some(function(c){return c!=="Toutes"&&c.slice(0,2)===d.c.slice(0,2)})})[0]||D.classes[0];g.push(d.c)}})},
    "Docs : ajout de "+ok.length+" document(s) en lot")
   .then(function(){var ko=rows.length-ok.length;$("binfo").textContent=ok.length+" document(s) en ligne"+(ko?" · "+ko+" échec(s) : clique « Tout envoyer » pour réessayer":"");b.disabled=!ko;toast(ok.length+" document(s) ajoutés. Visibles sur le site dans 1 à 2 minutes.","ok")})
   .catch(function(e){b.disabled=false;toast(e.message,"err")})}
