@@ -2,10 +2,15 @@
  "classes": [
   [
    "Toutes",
-   "1ATC FI",
+   "1ATC-A",
+   "1ATC-B",
+   "1ATC-C",
    "2AEI",
+   "2AMI",
    "2ARIT",
-   "2AMI"
+   "3AEI",
+   "3AMI",
+   "3ARIT"
   ],
   [
    "ITRST",
@@ -883,18 +888,1268 @@
    ],
    "semaine": "2026-11-30",
    "pdf": "files/edt/edt-2026-11-30-mx4h3n02.pdf#page=7"
+  },
+  "1ATC-A": {
+   "Lun": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP1 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. BONKOUNGOU Amadou"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP2 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. BONKOUNGOU Amadou"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TD : Thermodynamique",
+     "Salle 15",
+     "M. OUEDRAOGO Stéphane"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Électronique numérique",
+     "Salle 15",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Électronique numérique",
+     "Salle 15",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Architecture et fonctionnement des ordinateurs",
+     "Salle 15",
+     "Mme BAMBARA Fouziatou"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP4 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. BONKOUNGOU Amadou"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP3 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. BONKOUNGOU Amadou"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TD : Électronique numérique",
+     "Salle 1",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Organisation et méthode de maintenance",
+     "Salle 1",
+     "Dr OUATTARA Abu Drahamane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Organisation et méthode de maintenance",
+     "Salle 1",
+     "Dr OUATTARA Abu Drahamane"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 1",
+     "Salle 15",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 1",
+     "Salle 15",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Organisation et méthode de maintenance",
+     "Salle 15",
+     "Dr OUATTARA Abu Drahamane"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "10:30",
+     "Organisation et méthode de maintenance",
+     "Salle 15",
+     "Dr OUATTARA Abu Drahamane"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=1",
+   "devoirs": [
+    [
+     "DS1 Thermodynamique",
+     "2026-12-12"
+    ],
+    [
+     "DS2 Électricité Générale",
+     "2026-12-19"
+    ],
+    [
+     "DS Technique de communication",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "1ATC-B": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Technique de communication",
+     "Salle 1",
+     "M. ILBOUDO Abdoulaye"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique de communication",
+     "Salle 1",
+     "M. ILBOUDO Abdoulaye"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Technique de communication",
+     "Salle 1",
+     "M. ILBOUDO Abdoulaye"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique de communication",
+     "Salle 1",
+     "M. ILBOUDO Abdoulaye"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP1 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Électronique numérique",
+     "Salle 15",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Électronique numérique",
+     "Salle 15",
+     "M. COMPAORE Hassane"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Architecture et fonctionnement des ordinateurs",
+     "Salle 15",
+     "Mme BAMBARA Fouziatou"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP2 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP3 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Architecture et fonctionnement des ordinateurs",
+     "Salle 1",
+     "Mme BAMBARA Fouziatou"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP4 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP1 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Thermodynamique",
+     "Salle 1",
+     "M. OUEDRAOGO Salifou"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 1",
+     "Salle 1",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 1",
+     "Salle 1",
+     "Dr NEBIE Abdoul Wassiha"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=2",
+   "devoirs": [
+    [
+     "DS1 Thermodynamique",
+     "2026-12-12"
+    ],
+    [
+     "DS2 Électricité Générale",
+     "2026-12-19"
+    ],
+    [
+     "DS Technique de communication",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "1ATC-C": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 1",
+     "Salle 15",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 1",
+     "Salle 15",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP2 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP4 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP3 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Électronique numérique",
+     "Salle 1",
+     "M. COMPAORE Hassane"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 1",
+     "Salle 1",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 1",
+     "Salle 1",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP1 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Transfert thermique",
+     "Salle 15",
+     "M. OUEDRAOGO Stéphane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Transfert thermique",
+     "Salle 15",
+     "M. OUEDRAOGO Stéphane"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Organisation et méthode de maintenance",
+     "Salle 15",
+     "Dr OUATTARA Abu Drahamane"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Organisation et méthode de maintenance",
+     "Salle 1",
+     "Dr OUATTARA Abu Drahamane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Organisation et méthode de maintenance",
+     "Salle 1",
+     "Dr OUATTARA Abu Drahamane"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP2 : Électricité Générale",
+     "Labo Électricité Générale",
+     "M. OUEDRAOGO /Mme SAWADOGO"
+    ]
+   ],
+   "Sam": [
+    [
+     "10:30",
+     "13:30",
+     "Organisation et méthode de maintenance",
+     "Salle 15",
+     "Dr OUATTARA Abu Drahamane"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=3",
+   "devoirs": [
+    [
+     "DS1 Thermodynamique",
+     "2026-12-12"
+    ],
+    [
+     "DS2 Électricité Générale",
+     "2026-12-19"
+    ],
+    [
+     "DS Technique de communication",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "2AEI": {
+   "Lun": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP1 :API",
+     "Salle ER",
+     "M. OUEDRAOGO Zakaria"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP2 : API",
+     "Salle ER",
+     "M. OUEDRAOGO Zakaria"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "10:30",
+     "TD-GP1 : Informatique industrielle",
+     "Salle ER",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TD-GP2 : Informatique industrielle",
+     "Salle ER",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "14:00",
+     "17:00",
+     "Electronique de puissance",
+     "Salle ER",
+     "Dr SORE Saïdou"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 3",
+     "Salle ER",
+     "M. BASSOLETH Joseph"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 3",
+     "Salle ER",
+     "M. BASSOLETH Joseph"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Energies solaire photovoltaïque et autres Energies Renouvelables",
+     "Salle ER",
+     "Dre ZAGARE Solange"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "10:30",
+     "TD-GP2 : Informatique industrielle",
+     "Salle ER",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TD-GP1 : Informatique industrielle",
+     "Salle ER",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TD-GP2 : Informatique industrielle",
+     "Salle ER",
+     "M. NIKIEMA Daniel"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Electronique de puissance",
+     "Salle ER",
+     "Dr SORE Saïdou"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Electronique de puissance",
+     "Salle ER",
+     "Dr SORE Saïdou"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Energies solaire photovoltaïque et autres Energies Renouvelables",
+     "Salle ER",
+     "Dre ZAGARE Solange"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Statistique et probabilité",
+     "Salle ER",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Statistique et probabilité",
+     "Salle ER",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DS1 Analyse 3",
+     "",
+     ""
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=4",
+   "devoirs": [
+    [
+     "DS1 Informatique industrielle",
+     "2026-12-10"
+    ]
+   ]
+  },
+  "2ARIT": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Administration Réseaux informatiques 2",
+     "Salle 14",
+     "M. SANA / Mme YAMEOGO Leetitia"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ],
+    [
+     "16:00",
+     "19:00",
+     "TD : RTC/PABX",
+     "Salle 14",
+     "M. GANGO Louis"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Administration Réseaux informatiques 2",
+     "Salle 14",
+     "M. SANA / Mme YAMEOGO Leetitia"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Administration Réseaux informatiques 2",
+     "Salle 14",
+     "M. SANA / Mme YAMEOGO Leetitia"
+    ],
+    [
+     "14:00",
+     "17:00",
+     "Statistique et probabilité",
+     "Salle 14",
+     "Dr BERE Frédéric"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Administration systèmes informatiques sous Linux",
+     "Salle 14",
+     "M. BARRA Ousmane"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Analyse 3",
+     "Salle 14",
+     "Dr. YAMEOGO Claude"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Analyse 3",
+     "Salle 14",
+     "Dr. YAMEOGO Claude"
+    ],
+    [
+     "16:00",
+     "19:00",
+     "TD : RTC/PABX",
+     "Salle 14",
+     "M. GANGO Louis"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "TD : RTC/PABX",
+     "Salle 14",
+     "M. GANGO Louis"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : RTC/PABX",
+     "Salle 14",
+     "M. GANGO Louis"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DS1 Analyse 3",
+     "",
+     ""
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=5",
+   "devoirs": [
+    [
+     "DS1 Informatique industrielle",
+     "2026-12-10"
+    ]
+   ]
+  },
+  "2AMI": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Automates Programmables Industrielles",
+     "Salle 4 / Salle 12",
+     "Mme SAWADOGO Mouniratou"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Automates Programmables Industrielles",
+     "Salle 4 / Salle 12",
+     "Mme SAWADOGO Mouniratou"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Gestion et économie d'entreprise 2",
+     "Salle 14",
+     "Dre DAKOURE Kadjatou"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Gestion et économie d'entreprise 2",
+     "Salle 14",
+     "Dre DAKOURE Kadjatou"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Construction mécanique",
+     "Salle 4",
+     ""
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Technique frigorifique",
+     "Salle 4",
+     "M. KAMBWOLE Racine"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique frigorifique",
+     "Salle 4",
+     "M. KAMBWOLE Racine"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Construction mécanique",
+     "Salle 4",
+     ""
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Technique frigorifique",
+     "Salle 4",
+     "M. KAMBWOLE Racine"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Technique frigorifique",
+     "Salle 4",
+     "M. KAMBWOLE Racine"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DS1 Analyse fonctionnelle et structurelle",
+     "Salle 4 / Salle 14",
+     ""
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Informatique industrielle",
+     "Salle 4",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Informatique industrielle",
+     "Salle 4",
+     "M. NIKIEMA Daniel"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Statistique et probabilité",
+     "Salle 4",
+     "Dr BERE Frédéric"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Techniques de communication 2",
+     "Salle 4",
+     "Dr SANA Clauris"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Techniques de communication 2",
+     "Salle 4",
+     "Dr SANA Clauris"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DS1 Analyse 3",
+     "",
+     ""
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=6",
+   "devoirs": [
+    [
+     "DS1 Informatique industrielle",
+     "2026-12-10"
+    ],
+    [
+     "DS2 Analyse fonctionnelle et structurelle",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "3AEI": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "Introduction aux bases de données",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Introduction aux bases de données",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP3 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP1 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP2 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Mathématiques appliquées",
+     "Salle 12",
+     "Dr BERE Frédéric"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Mathématiques appliquées",
+     "Annexe Ouaga 2000 Salle 01",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Mathématiques appliquées",
+     "Annexe Ouaga 2000 Salle 01",
+     "Dr BERE Frédéric"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Exploitation des centrales électriques thermiques",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. TAPSOBA Grégoire"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Introduction aux bases de données",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Introduction aux bases de données",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DAO-Autocad",
+     "Annexe Ouaga 2000 Salle 01",
+     ""
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Modélisation des machines électriques",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. BAYALA Bapio"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Modélisation des machines électriques",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. BAYALA Bapio"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DAO-Autocad",
+     "Annexe Ouaga 2000 Salle 01",
+     ""
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "12:00",
+     "Droit du travail",
+     "Annexe Ouaga 2000 Salle 01",
+     "M. SINGA Vincent de Paul"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=7",
+   "devoirs": [
+    [
+     "DS1 Modélisation des machines électriques",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "3ARIT": {
+   "Lun": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Capteurs et Instrumentation",
+     "Salle 3",
+     "M. COULIBALY Souleymane"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Capteurs et Instrumentation",
+     "Salle 3",
+     "M. COULIBALY Souleymane"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Réseaux mobiles 2",
+     "Salle 3",
+     "M. KAFANDO Bila"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "12:30",
+     "Anglais technique 3",
+     "Salle 3",
+     "M. NANGO Missiri"
+    ],
+    [
+     "16:00",
+     "19:00",
+     "Traitement du signal 3",
+     "Salle 3",
+     "M. SANOGO Aboubacar"
+    ]
+   ],
+   "Mer": [
+    [
+     "07:30",
+     "09:30",
+     "Gestion et économie d'entreprise 3",
+     "Salle 3",
+     "Dre DAKOURE Kadjatou"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Gestion et économie d'entreprise 3",
+     "Salle 3",
+     "Dre DAKOURE Kadjatou"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Réseaux mobiles 2",
+     "Salle 3",
+     "M. KAFANDO Bila"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "12:30",
+     "Anglais technique 3",
+     "Salle 3",
+     "M. NANGO Missiri"
+    ],
+    [
+     "16:00",
+     "19:00",
+     "Traitement du signal 3",
+     "Salle 3",
+     "M. SANOGO Aboubacar"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "Introduction aux bases de données",
+     "Salle 3",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Introduction aux bases de données",
+     "Salle 3",
+     "M. SAGA Soumaila"
+    ],
+    [
+     "14:00",
+     "18:00",
+     "Droit du travail",
+     "Salle 3",
+     "M. SINGA Vincent de Paul"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "Traitement du signal 3",
+     "Salle 3",
+     "M. SANOGO Aboubacar"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Traitement du signal 3",
+     "Salle 3",
+     "M. SANOGO Aboubacar"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "DS1 Transmissions numériques",
+     "",
+     ""
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=8",
+   "devoirs": [
+    [
+     "DS1 Traitement du signal 3",
+     "2026-12-17"
+    ]
+   ]
+  },
+  "3AMI": {
+   "Lun": [
+    [
+     "07:30",
+     "10:30",
+     "TP-GP3 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:30",
+     "13:30",
+     "TP-GP1 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Exploitation des centrales électriques thermiques",
+     "Salle 12",
+     "M. TAPSOBA Grégoire"
+    ]
+   ],
+   "Mar": [
+    [
+     "07:30",
+     "09:30",
+     "Mathématiques appliquées",
+     "Salle 12",
+     "Dr NEBIE Abdoul Wassiha"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Mathématiques appliquées",
+     "Salle 12",
+     "Dr NEBIE Abdoul Wassiha"
+    ]
+   ],
+   "Jeu": [
+    [
+     "07:30",
+     "09:30",
+     "Droit du travail",
+     "Salle 12",
+     "M. SINGA Vincent de Paul"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "Droit du travail",
+     "Salle 12",
+     "M. SINGA Vincent de Paul"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "TP-GP2 : Asservissement numérique",
+     "Labo Réseaux",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Ven": [
+    [
+     "07:30",
+     "09:30",
+     "TD : Droit du travail",
+     "Salle 12",
+     "M. SINGA Vincent de Paul"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TD : Droit du travail",
+     "Salle 12",
+     "M. SINGA Vincent de Paul"
+    ],
+    [
+     "15:00",
+     "18:00",
+     "Mathématiques appliquées",
+     "Salle 12",
+     "Dr NEBIE Abdoul Wassiha"
+    ]
+   ],
+   "Sam": [
+    [
+     "07:30",
+     "09:30",
+     "TP-GP2 : DAO-Autocad",
+     "Salle 12",
+     "Mme KANAZOE Sarata"
+    ],
+    [
+     "10:00",
+     "12:15",
+     "TP-GP2 : DAO-Autocad",
+     "Salle 12",
+     "Mme KANAZOE Sarata"
+    ]
+   ],
+   "Mer": [
+    [
+     "15:00",
+     "18:00",
+     "Introduction aux bases de données",
+     "Salle 12",
+     "M. SAGA Soumaila"
+    ]
+   ],
+   "semaine": "2026-11-30",
+   "pdf": "files/edt/edt-2026-11-30-1atc-2a-3a.pdf#page=9",
+   "devoirs": [
+    [
+     "DS DAO-Autocad",
+     "2026-12-12"
+    ],
+    [
+     "DS1 Modélisation des machines électriques",
+     "2026-12-17"
+    ]
+   ]
   }
  },
  "news": [
   {
    "c": "Toutes",
    "k": "Emploi du temps",
-   "t": "Emploi du temps de la semaine du 30/11/2026 publié",
+   "t": "Emploi du temps de la semaine du 30/11/2026 : cycle ingénieur (IC)",
    "x": "Classes : IC1-A, IC1-B, IC1-C, IC2-A, IC2-B, IC3-GSE, IC3-GSN.",
+   "d": "2026-12-01"
+  },
+  {
+   "c": "Toutes",
+   "k": "Emploi du temps",
+   "t": "Emploi du temps de la semaine du 30/11/2026 : 1ATC, 2A et 3A",
+   "x": "Avec les devoirs prévus. Classes : 1ATC-A, 1ATC-B, 1ATC-C, 2AEI, 2ARIT, 2AMI, 3AEI, 3ARIT, 3AMI.",
    "d": "2026-12-01"
   }
  ],
  "groupes": {
+  "1ATC FI": [
+   "1ATC-A",
+   "1ATC-B",
+   "1ATC-C"
+  ],
   "2ATC FI": [
    "2AEI",
    "2ARIT",
