@@ -187,6 +187,310 @@
    "m": "Transferts thermiques",
    "y": "",
    "u": "files/docs/1atc-fi/cours-transferts-thermiques-resume-de-cours-transferts-thermiques-rayonnement.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "TD",
+   "n": "TD d’automatique : transformée de Laplace, fonctions de transfert",
+   "m": "Automatique",
+   "y": 2026,
+   "u": "files/docs/2atc-fi/td-automatique-td-dautomatique-transformee-de-laplace-fonctions-de-transfert-2026.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Corrigé",
+   "n": "Correction manuscrite des TD d’automatique (SIDIBE Drissa)",
+   "m": "Automatique",
+   "y": "",
+   "u": "files/docs/2atc-fi/corrige-automatique-correction-manuscrite-des-td-dautomatique-sidibe-drissa.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Corrigé",
+   "n": "Correction manuscrite du TD d’automatique (28/02/2025)",
+   "m": "Automatique",
+   "y": 2025,
+   "u": "files/docs/2atc-fi/corrige-automatique-correction-manuscrite-du-td-dautomatique-28-02-2025-2025.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Ancien sujet",
+   "n": "Devoir n°1 de systèmes linéaires continus (2iE, CPGE1)",
+   "m": "Automatique",
+   "y": 2026,
+   "u": "files/docs/2atc-fi/ancien-sujet-automatique-devoir-n1-de-systemes-lineaires-continus-2ie-cpge1-2026.pdf"
+  },
+  {
+   "c": "2AMI",
+   "t": "TD",
+   "n": "TD 4 : numérisation des systèmes asservis",
+   "m": "Automatique",
+   "y": "",
+   "u": "files/docs/2ami/td-automatique-td-4-numerisation-des-systemes-asservis.pdf"
+  },
+  {
+   "c": "3A",
+   "t": "Cours",
+   "n": "Cours d’asservissement numérique (L3/S5)",
+   "m": "Asservissement numérique",
+   "y": "",
+   "u": "files/docs/3a/cours-asservissement-numerique-cours-dasservissement-numerique-l3-s5.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Cours GRAFCET",
+   "m": "Automatismes",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/cours-automatismes-cours-grafcet-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Cours sur les automates programmables industriels (API)",
+   "m": "Automatismes",
+   "y": 2024,
+   "u": "files/docs/1atc-fi/cours-automatismes-cours-sur-les-automates-programmables-industriels-api-2024.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "TD d’automatisme : GRAFCET, chariot automatisé (1AEI-MI)",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/td-automatismes-td-dautomatisme-grafcet-chariot-automatise-1aei-mi.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "TD 1 : programmation Ladder (temporisations)",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/td-automatismes-td-1-programmation-ladder-temporisations.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "TD 2 : pilotage de deux moteurs par API",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/td-automatismes-td-2-pilotage-de-deux-moteurs-par-api.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "TD",
+   "n": "TD 3 : feux tricolores",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/td-automatismes-td-3-feux-tricolores.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "QCM complet sur les automates programmables (avec réponses)",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-automatismes-qcm-complet-sur-les-automates-programmables-avec-reponses.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Automates programmables : questions-réponses",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-automatismes-automates-programmables-questions-reponses.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Démarrages du moteur asynchrone triphasé",
+   "m": "Électrotechnique",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electrotechnique-demarrages-du-moteur-asynchrone-triphase.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Polycopié : automatismes industriels (Univ. de Guelma)",
+   "m": "Automatismes",
+   "y": 2020,
+   "u": "files/docs/1atc-fi/cours-automatismes-polycopie-automatismes-industriels-univ-de-guelma-2020.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Cours d’automatismes industriels (STI)",
+   "m": "Automatismes",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-automatismes-cours-dautomatismes-industriels-sti.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Corrigé",
+   "n": "Correction manuscrite du TD d’électronique analogique (2A)",
+   "m": "Électronique analogique",
+   "y": 2026,
+   "u": "files/docs/2atc-fi/corrige-electronique-analogique-correction-manuscrite-du-td-delectronique-analog-2026.pdf"
+  },
+  {
+   "c": "2AEI",
+   "t": "TD",
+   "n": "TD 1 : transformateur monophasé",
+   "m": "Électrotechnique",
+   "y": 2025,
+   "u": "files/docs/2aei/td-electrotechnique-td-1-transformateur-monophase-2025.pdf"
+  },
+  {
+   "c": "2AMI",
+   "t": "TD",
+   "n": "TD 2 : transformateur triphasé (indice horaire)",
+   "m": "Électrotechnique",
+   "y": 2025,
+   "u": "files/docs/2ami/td-electrotechnique-td-2-transformateur-triphase-indice-horaire-2025.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "TD",
+   "n": "TD 3 : moteur asynchrone (M. ZONGO)",
+   "m": "Électrotechnique",
+   "y": 2016,
+   "u": "files/docs/2atc-fi/td-electrotechnique-td-3-moteur-asynchrone-m-zongo-2016.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Cours : transformateur triphasé",
+   "m": "Électrotechnique",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electrotechnique-cours-transformateur-triphase.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "TD",
+   "n": "TD d’électronique analogique (2A EI, MI, RIT)",
+   "m": "Électronique analogique",
+   "y": 2026,
+   "u": "files/docs/2atc-fi/td-electronique-analogique-td-delectronique-analogique-2a-ei-mi-rit-2026.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Redressement commandé et onduleur assisté (SORE Saidou)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-redressement-commande-et-onduleur-assiste-sore-s.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Redresseurs non commandés : étude comparative (SORE Saidou)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-redresseurs-non-commandes-etude-comparative-sore.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Les onduleurs autonomes (SORE Saidou)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-les-onduleurs-autonomes-sore-saidou.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Les gradateurs (SORE Saidou)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-les-gradateurs-sore-saidou.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Synthèse des convertisseurs statiques (SORE Saidou)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-synthese-des-convertisseurs-statiques-sore-saido.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Composants de l’électronique de puissance (C. Chevassu)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-composants-de-lelectronique-de-puissance-c-cheva.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Chapitre 3 : les onduleurs (F. Sincère)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-chapitre-3-les-onduleurs-f-sincere.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Chapitre 4 : les gradateurs (F. Sincère)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-chapitre-4-les-gradateurs-f-sincere.pdf"
+  },
+  {
+   "c": "2ATC FI",
+   "t": "Cours",
+   "n": "Les hacheurs",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/2atc-fi/cours-electronique-de-puissance-les-hacheurs.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Le redressement non commandé (diapositives 1ATC)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-le-redressement-non-commande-diapositives-1atc.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Le redressement commandé (diapositives 1ATC)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-le-redressement-commande-diapositives-1atc.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Les composants de puissance",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-les-composants-de-puissance.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Redressement commandé monophasé : le thyristor",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-redressement-commande-monophase-le-thyristor.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Redressement commandé : cours complet",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-redressement-commande-cours-complet.pdf"
+  },
+  {
+   "c": "1ATC FI",
+   "t": "Cours",
+   "n": "Redressement monophasé commandé (2e partie)",
+   "m": "Électronique de puissance",
+   "y": "",
+   "u": "files/docs/1atc-fi/cours-electronique-de-puissance-redressement-monophase-commande-2e-partie.pdf"
   }
  ],
  "edt": {
@@ -2154,6 +2458,11 @@
    "2AEI",
    "2ARIT",
    "2AMI"
+  ],
+  "3A": [
+   "3AEI",
+   "3ARIT",
+   "3AMI"
   ]
  }
 }
